@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мяу-сайт 🐱</title>
+  <style>
+    :root {
+      --orange: #f6a35c;
+      --cream: #fff7ef;
+      --brown: #4a3728;
+      --dark: #2b2118;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--orange);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    }
+    header h1 { font-size: 3rem; letter-spacing: 1px; }
+    header p { font-size: 1.15rem; opacity: .95; margin-top: .5rem; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      background: #fff;
+      border-bottom: 1px solid #f0e0d0;
+    }
+    nav a {
+      color: var(--brown);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color .2s;
+    }
+    nav a:hover { color: var(--orange); }
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-size: 2rem;
+      color: var(--brown);
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--orange);
+      padding-left: .75rem;
+    }
+    .cats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .cat-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,.06);
+      transition: transform .2s;
+    }
+    .cat-card:hover { transform: translateY(-4px); }
+    .cat-emoji { font-size: 4rem; display: block; margin-bottom: .5rem; }
+    .cat-card h3 { color: var(--orange); margin-bottom: .5rem; }
+    .cat-card p { font-size: .95rem; color: #6b5c4d; }
+    #fact-box {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,.06);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    #fact-text { flex: 1; min-width: 200px; font-style: italic; color: var(--brown); }
+    button {
+      background: var(--orange);
+      color: #fff;
+      border: none;
+      padding: .8rem 1.5rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    button:hover { background: #e08a3c; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: var(--brown);
+      color: #f0e0d0;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐱 Мяу-сайт</h1>
+    <p>Всё самое интересное о наших пушистых друзьях</p>
+  </header>
+
+  <nav>
+    <a href="#breeds">Породы</a>
+    <a href="#facts">Факты</a>
+    <a href="#about">О проекте</a>
+  </nav>
+
+  <main>
+    <section id="breeds">
+      <h2>Породы</h2>
+      <div class="cats">
+        <div class="cat-card">
+          <span class="cat-emoji">🐈</span>
+          <h3>Мейн-кун</h3>
+          <p>Самая крупная домашняя порода. Дружелюбна и независима.</p>
+        </div>
+        <div class="cat-card">
+          <span class="cat-emoji">🐈‍⬛</span>
+          <h3>Британская короткошёрстная</h3>
+          <p>Плотная шерсть, плюшевый вид и спокойный характер.</p>
+        </div>
+        <div class="cat-card">
+          <span class="cat-emoji">😺</span>
+          <h3>Сфинкс</h3>
+          <p>Без шерсти, но очень тёплый и ласковый характер.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="facts">
+      <h2>Интересный факт</h2>
+      <div id="fact-box">
+        <span id="fact-text">Нажми кнопку, чтобы узнать случайный факт о котах!</span>
+        <button id="fact-btn">Ещё факт 🐾</button>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>О проекте</h2>
+      <p>Этот сайт создан в рамках лабораторной работы для демонстрации возможностей GitHub Pages. Он полностью статический, поэтому отлично подходит для бесплатного хостинга.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Мяу-сайт · Сделано с ❤️ к котам</p>
+  </footer>
+
+  <script>
+    const facts = [
+      "Коты спят около 16 часов в сутки.",
+      "У кошек 32 мышцы в каждом ухе.",
+      "Мурлыканье может способствовать заживлению тканей.",
+      "Кошки не чувствуют сладкого вкуса.",
+      "Нос кошки уникален, как отпечаток пальца у человека.",
+      "Кошки могут поворачивать уши на 180 градусов."
+    ];
+    const factText = document.getElementById("fact-text");
+    const btn = document.getElementById("fact-btn");
+    btn.addEventListener("click", () => {
+      const random = facts[Math.floor(Math.random() * facts.length)];
+      factText.textContent = random;
+    });
+  </script>
+</body>
+</html>
